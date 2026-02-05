@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me | Yasindu Portfolio</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family: 'Poppins', sans-serif; }
+        body { background:#0f172a; color:#e5e7eb; }
+        a { text-decoration:none; color:inherit; }
+
+        nav { display:flex; justify-content:space-between; padding:20px 60px; background:rgba(15,23,42,0.9); position:fixed; width:100%; top:0; }
+        nav .logo { font-weight:700; font-size:24px; color:#38bdf8; }
+        nav ul { list-style:none; display:flex; gap:30px; }
+        nav ul li a { transition:0.3s; }
+        nav ul li a:hover { color:#38bdf8; }
+
+        .about { padding:120px 20px 50px 20px; max-width:900px; margin:auto; text-align:center; }
+        .about h1 { font-size:2.5rem; margin-bottom:20px; animation:fadeIn 1s ease forwards; }
+        .about p { line-height:1.8; font-size:1.1rem; animation:slideUp 1s ease forwards; }
+
+        @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+        @keyframes slideUp { from {opacity:0; transform:translateY(30px);} to {opacity:1; transform:translateY(0);} }
+
+        footer { text-align:center; padding:20px 0; background:rgba(15,23,42,0.9); margin-top:40px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">YP</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="about">
+        <h1>About Me</h1>
+        <p>Hello! I am Yasindu Pothuwila, a passionate BSc IT and Architecture student. I specialize in creating digital experiences with modern design and clean aesthetics. My work blends logic, creativity, and functionality, perfect for innovative portfolios and interactive projects.</p>
+    </section>
+
+    <footer>
+        &copy; 2026 Yasindu Pothuwila.
+
+    </footer>
+
+</body>
+</html>

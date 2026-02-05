@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yasindu | Portfolio</title>
+    <style>
+        /* --- General Reset & Font --- */
+        * { margin:0; padding:0; box-sizing:border-box; font-family: 'Poppins', sans-serif; }
+        body { background:#0f172a; color:#e5e7eb; }
+        a { text-decoration:none; color:inherit; }
+
+        /* --- Navbar --- */
+        nav { display:flex; justify-content:space-between; padding:20px 60px; background:rgba(15,23,42,0.9); position:fixed; width:100%; top:0; }
+        nav .logo { font-weight:700; font-size:24px; color:#38bdf8; }
+        nav ul { list-style:none; display:flex; gap:30px; }
+        nav ul li a { transition:0.3s; }
+        nav ul li a:hover { color:#38bdf8; }
+
+        /* --- Hero Section --- */
+        .hero { height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; padding:0 20px; }
+        .hero h1 { font-size:3rem; color:#e5e7eb; animation:fadeIn 1.2s ease forwards; }
+        .hero h1 span { color:#38bdf8; }
+        .hero p { margin-top:15px; font-size:1.2rem; animation:slideUp 1.2s ease forwards; }
+        .btn { display:inline-block; margin-top:20px; padding:12px 30px; background:#38bdf8; color:#020617; border-radius:30px; transition:0.3s; }
+        .btn:hover { transform:scale(1.05); }
+
+        /* --- Animations --- */
+        @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+        @keyframes slideUp { from { opacity:0; transform:translateY(30px);} to { opacity:1; transform:translateY(0);} }
+
+        /* --- Footer --- */
+        footer { text-align:center; padding:20px 0; background:rgba(15,23,42,0.9); margin-top:40px; }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">YP</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="project.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <h1>Hi, I'm <span>Yasindu</span></h1>
+            <p>BSc IT | Architecture | Developer | Designer</p>
+            <a href="project.html" class="btn">View Projects</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Yasindu Pothuwila.
+
+    </footer>
+
+</body>
+</html>
